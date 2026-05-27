@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Privacy Policy
+    url: https://aspt2022.github.io/Atab/privacy.html
+    about: Read the A-Tab privacy policy.
+  - name: Security Contact
+    url: mailto:spt20220202@gmail.com
+    about: Please report security issues by email.

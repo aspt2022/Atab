@@ -1,0 +1,44 @@
+name: 功能建议
+description: 提出 A-Tab 的功能建议或体验优化
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢建议。请尽量描述你想解决的实际使用问题。
+  - type: textarea
+    id: problem
+    attributes:
+      label: 你想解决什么问题？
+      description: 描述当前使用中不顺手或缺少的地方。
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 你希望怎么改？
+      description: 描述你期待的功能、交互或样式。
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: 参考截图或产品
+      description: 如果有参考图、参考产品或录屏，可以放在这里。
+  - type: dropdown
+    id: area
+    attributes:
+      label: 功能范围
+      options:
+        - 桌面图标 / 文件夹
+        - Dock 模式
+        - 收藏 / 标签
+        - 壁纸
+        - WebDAV 云备份
+        - 小组件
+        - 设置面板
+        - 其他
+    validations:
+      required: true
