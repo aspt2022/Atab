@@ -9,31 +9,30 @@
   <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="index.html" aria-label="A-Tab 首页">
+  <header class="legal-topbar">
+    <a class="legal-brand" href="index.html" aria-label="A-Tab 首页">
       <img src="assets/icon.png" alt="" width="38" height="38">
       <span>A-Tab</span>
     </a>
-    <nav class="top-nav" aria-label="主导航">
-      <a href="privacy.html" aria-current="page">隐私政策</a>
+    <nav class="legal-nav" aria-label="主导航">
+      <a href="index.html">首页</a>
       <a href="support.html">支持</a>
       <a href="https://github.com/aspt2022/Atab/issues">反馈</a>
       <a href="privacy_en-US.html">English</a>
     </nav>
   </header>
 
-  <main class="page-shell">
-    <section class="page-heading">
-      <p class="eyebrow">隐私政策</p>
+  <main class="legal-document">
+    <header class="legal-heading">
       <h1>A-Tab 隐私政策</h1>
-      <p class="lead narrow">生效日期：2026-05-27</p>
-    </section>
+      <p>生效日期：2026-05-27</p>
+    </header>
 
-    <section class="content-panel notice">
+    <section class="legal-summary" aria-label="隐私政策摘要">
       <p>A-Tab 不出售用户数据，不将用户数据用于广告画像，用户数据只保存在用户本机内部，如果开启 WebDAV 功能，用户数据将只会云备份到自己选择的 WebDAV 运营商服务器中。</p>
     </section>
 
-    <section class="content-panel">
+    <section class="legal-section">
       <h2>1. 我们处理哪些数据</h2>
       <p>A-Tab 会在用户浏览器本地保存或处理以下数据，用于提供用户主动使用的功能：</p>
       <ul>
@@ -46,12 +45,12 @@
       </ul>
     </section>
 
-    <section class="content-panel">
+    <section class="legal-section">
       <h2>2. 数据如何使用</h2>
       <p>这些数据仅用于提供 A-Tab 的新标签页、桌面图标、文件夹、Dock、收藏管理、标签、小组件、壁纸、搜索、WebDAV 备份恢复等功能。</p>
     </section>
 
-    <section class="content-panel">
+    <section class="legal-section">
       <h2>3. 数据存储位置</h2>
       <ul>
         <li>用户配置和扩展数据只保存在用户本机浏览器存储中，包括 chrome.storage、localStorage 或 IndexedDB。</li>
@@ -60,7 +59,7 @@
       </ul>
     </section>
 
-    <section class="content-panel">
+    <section class="legal-section">
       <h2>4. 第三方服务</h2>
       <p>A-Tab 在用户使用对应功能时会请求以下第三方服务，用于获取壁纸、行情、搜索或图标等用户可见内容。这些请求不会把用户配置、备份文件或 WebDAV 应用密码发送给开发者：</p>
       <ul>
@@ -72,7 +71,7 @@
       <p>这些第三方服务可能根据其自身隐私政策处理请求。A-Tab 不控制这些第三方服务的数据处理方式。</p>
     </section>
 
-    <section class="content-panel">
+    <section class="legal-section">
       <h2>5. 浏览器权限说明</h2>
       <ul>
         <li><strong>storage</strong>：保存图标、收藏、标签、小组件、壁纸、主题和设置。</li>
@@ -83,13 +82,13 @@
       </ul>
     </section>
 
-    <section class="content-panel">
+    <section class="legal-section">
       <h2>6. WebDAV 云备份</h2>
       <p>WebDAV 云备份是可选功能。用户不配置 WebDAV 时，A-Tab 不会上传备份文件。用户配置后，上传、恢复和自动备份会连接用户填写的 WebDAV 地址。</p>
       <p>WebDAV 应用密码会以加密形式保存在备份中，而不是以明文形式写入备份文件。用户需要自行选择 WebDAV 服务提供方，并管理 WebDAV 服务地址、账号和应用密码。</p>
     </section>
 
-    <section class="content-panel">
+    <section class="legal-section">
       <h2>7. 用户控制</h2>
       <ul>
         <li>用户可以在扩展设置中修改或删除图标、收藏、标签、小组件、壁纸和 WebDAV 配置。</li>
@@ -99,25 +98,25 @@
       </ul>
     </section>
 
-    <section class="content-panel">
+    <section class="legal-section">
       <h2>8. 数据安全</h2>
       <p>A-Tab 不提供账号登录、开发者云服务或数据中转服务器，插件内置服务端暂无部署计划。</p>
       <p>第三方壁纸、行情、搜索和图标请求只在对应功能使用时发起。WebDAV 请求只在用户主动配置并使用云备份功能时发起，连接目标由用户填写和管理。</p>
     </section>
 
-    <section class="content-panel">
+    <section class="legal-section">
       <h2>9. 联系方式</h2>
       <p>如有隐私问题、数据问题或安全问题，可以通过以下方式联系：</p>
       <p><a href="mailto:spt20220202@gmail.com">spt20220202@gmail.com</a></p>
     </section>
 
-    <section class="content-panel">
+    <section class="legal-section">
       <h2>10. 政策更新</h2>
       <p>如果 A-Tab 的功能或数据处理方式发生变化，本隐私政策会同步更新。更新后的政策会发布在本页面。</p>
     </section>
   </main>
 
-  <footer class="site-footer">
+  <footer class="legal-footer">
     <span>A-Tab</span>
     <a href="privacy_en-US.html">English</a>
   </footer>
